@@ -1,0 +1,26 @@
+<resources>
+    <style name="SketchTheme" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/blue</item>
+        <item name="colorSecondary">@color/teal</item>
+        <item name="android:windowBackground">@color/paper</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:navigationBarColor">@color/paper</item>
+        <item name="android:statusBarColor">@color/clear</item>
+    </style>
+    <style name="DayLabel">
+        <item name="android:textColor">@color/blue</item>
+        <item name="android:textSize">@dimen/label</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.08</item>
+    </style>
+    <style name="Heading">
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:textSize">@dimen/heading</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="RoundedArt">
+        <item name="cornerSize">@dimen/gap</item>
+    </style>
+</resources>

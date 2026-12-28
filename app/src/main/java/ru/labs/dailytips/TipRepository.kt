@@ -1,0 +1,36 @@
+package ru.labs.dailytips
+
+object TipRepository {
+    val tips = listOf(
+        Tip(1, R.string.title_01, R.string.summary_01, R.string.detail_01, R.drawable.study_01),
+        Tip(2, R.string.title_02, R.string.summary_02, R.string.detail_02, R.drawable.study_02),
+        Tip(3, R.string.title_03, R.string.summary_03, R.string.detail_03, R.drawable.study_03),
+        Tip(4, R.string.title_04, R.string.summary_04, R.string.detail_04, R.drawable.study_04),
+        Tip(5, R.string.title_05, R.string.summary_05, R.string.detail_05, R.drawable.study_05),
+        Tip(6, R.string.title_06, R.string.summary_06, R.string.detail_06, R.drawable.study_06),
+        Tip(7, R.string.title_07, R.string.summary_07, R.string.detail_07, R.drawable.study_07),
+        Tip(8, R.string.title_08, R.string.summary_08, R.string.detail_08, R.drawable.study_08),
+        Tip(9, R.string.title_09, R.string.summary_09, R.string.detail_09, R.drawable.study_09),
+        Tip(10, R.string.title_10, R.string.summary_10, R.string.detail_10, R.drawable.study_10),
+        Tip(11, R.string.title_11, R.string.summary_11, R.string.detail_11, R.drawable.study_11),
+        Tip(12, R.string.title_12, R.string.summary_12, R.string.detail_12, R.drawable.study_12),
+        Tip(13, R.string.title_13, R.string.summary_13, R.string.detail_13, R.drawable.study_13),
+        Tip(14, R.string.title_14, R.string.summary_14, R.string.detail_14, R.drawable.study_14),
+        Tip(15, R.string.title_15, R.string.summary_15, R.string.detail_15, R.drawable.study_15),
+        Tip(16, R.string.title_16, R.string.summary_16, R.string.detail_16, R.drawable.study_16),
+        Tip(17, R.string.title_17, R.string.summary_17, R.string.detail_17, R.drawable.study_17),
+        Tip(18, R.string.title_18, R.string.summary_18, R.string.detail_18, R.drawable.study_18),
+        Tip(19, R.string.title_19, R.string.summary_19, R.string.detail_19, R.drawable.study_19),
+        Tip(20, R.string.title_20, R.string.summary_20, R.string.detail_20, R.drawable.study_20),
+        Tip(21, R.string.title_21, R.string.summary_21, R.string.detail_21, R.drawable.study_21),
+        Tip(22, R.string.title_22, R.string.summary_22, R.string.detail_22, R.drawable.study_22),
+        Tip(23, R.string.title_23, R.string.summary_23, R.string.detail_23, R.drawable.study_23),
+        Tip(24, R.string.title_24, R.string.summary_24, R.string.detail_24, R.drawable.study_24),
+        Tip(25, R.string.title_25, R.string.summary_25, R.string.detail_25, R.drawable.study_25),
+        Tip(26, R.string.title_26, R.string.summary_26, R.string.detail_26, R.drawable.study_26),
+        Tip(27, R.string.title_27, R.string.summary_27, R.string.detail_27, R.drawable.study_27),
+        Tip(28, R.string.title_28, R.string.summary_28, R.string.detail_28, R.drawable.study_28),
+        Tip(29, R.string.title_29, R.string.summary_29, R.string.detail_29, R.drawable.study_29),
+        Tip(30, R.string.title_30, R.string.summary_30, R.string.detail_30, R.drawable.study_30),
+    )
+}

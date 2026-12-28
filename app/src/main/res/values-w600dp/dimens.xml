@@ -1,0 +1,5 @@
+<resources>
+    <dimen name="edge">32dp</dimen>
+    <dimen name="thumb">112dp</dimen>
+    <dimen name="art_size">300dp</dimen>
+</resources>
