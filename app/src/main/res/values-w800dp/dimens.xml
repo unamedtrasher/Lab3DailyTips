@@ -1,0 +1,6 @@
+<resources>
+    <dimen name="edge">24dp</dimen>
+    <dimen name="gap">12dp</dimen>
+    <dimen name="thumb">112dp</dimen>
+    <dimen name="summary">14sp</dimen>
+</resources>

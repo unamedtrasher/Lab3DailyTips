@@ -1,6 +1,8 @@
 <resources>
     <integer name="columns">2</integer>
-    <dimen name="edge">32dp</dimen>
-    <dimen name="thumb">112dp</dimen>
+    <dimen name="edge">14dp</dimen>
+    <dimen name="thumb">72dp</dimen>
+    <dimen name="gap">9dp</dimen>
+    <dimen name="summary">13sp</dimen>
     <dimen name="art_size">300dp</dimen>
 </resources>
