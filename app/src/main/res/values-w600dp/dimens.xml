@@ -1,4 +1,5 @@
 <resources>
+    <integer name="columns">2</integer>
     <dimen name="edge">32dp</dimen>
     <dimen name="thumb">112dp</dimen>
     <dimen name="art_size">300dp</dimen>

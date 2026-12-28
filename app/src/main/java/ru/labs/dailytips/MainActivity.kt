@@ -10,7 +10,7 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setScreen(R.layout.activity_main)
-        val columns = if (resources.configuration.screenWidthDp >= 640) 2 else 1
+        val columns = resources.getInteger(R.integer.columns)
         val list = findViewById<RecyclerView>(R.id.tips)
         list.layoutManager = GridLayoutManager(this, columns)
         list.adapter = TipAdapter(TipRepository.tips) { day ->
