@@ -1,0 +1,21 @@
+<resources>
+    <dimen name="land_art">196dp</dimen>
+    <integer name="columns">1</integer>
+    <dimen name="zero">0dp</dimen>
+    <dimen name="edge">16dp</dimen>
+    <dimen name="gap">12dp</dimen>
+    <dimen name="small">6dp</dimen>
+    <dimen name="tiny">3dp</dimen>
+    <dimen name="round">18dp</dimen>
+    <dimen name="lift">2dp</dimen>
+    <dimen name="thumb">94dp</dimen>
+    <dimen name="icon">38dp</dimen>
+    <dimen name="arrow">20dp</dimen>
+    <dimen name="bar">52dp</dimen>
+    <dimen name="art_size">260dp</dimen>
+    <dimen name="heading">25sp</dimen>
+    <dimen name="title">18sp</dimen>
+    <dimen name="summary">14sp</dimen>
+    <dimen name="body">17sp</dimen>
+    <dimen name="label">13sp</dimen>
+</resources>

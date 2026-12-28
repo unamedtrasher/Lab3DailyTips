@@ -1,0 +1,12 @@
+package ru.labs.dailytips
+
+import androidx.annotation.DrawableRes
+import androidx.annotation.StringRes
+
+data class Tip(
+    val day: Int,
+    @StringRes val title: Int,
+    @StringRes val summary: Int,
+    @StringRes val detail: Int,
+    @DrawableRes val image: Int
+)

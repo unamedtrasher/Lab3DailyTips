@@ -1,0 +1,27 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/screen"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical">
+    <Button android:id="@+id/back" style="@style/Widget.MaterialComponents.Button.TextButton"
+        android:layout_width="wrap_content" android:layout_height="@dimen/bar"
+        android:layout_marginStart="@dimen/gap" android:text="@string/back"
+        android:textAllCaps="false" app:icon="@drawable/back"/>
+    <ScrollView android:id="@+id/reading" android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:padding="@dimen/edge" android:orientation="vertical">
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/example" android:layout_width="@dimen/art_size"
+                android:layout_height="@dimen/art_size" android:layout_gravity="center_horizontal"
+                app:shapeAppearanceOverlay="@style/RoundedArt"/>
+            <TextView android:id="@+id/day" style="@style/DayLabel" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:layout_marginTop="@dimen/edge"/>
+            <TextView android:id="@+id/title" style="@style/Heading" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="@dimen/small"/>
+            <TextView android:id="@+id/instructions" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:textSize="@dimen/body"
+                android:lineSpacingExtra="@dimen/tiny" android:textColor="@color/text"
+                android:layout_marginTop="@dimen/gap" android:layout_marginBottom="@dimen/edge"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
