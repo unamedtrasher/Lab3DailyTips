@@ -1,0 +1,29 @@
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_margin="@dimen/small"
+    android:clickable="true" android:focusable="true"
+    app:cardBackgroundColor="@color/white" app:cardCornerRadius="@dimen/round"
+    app:cardElevation="@dimen/lift">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_vertical" android:padding="@dimen/gap">
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/preview" android:layout_width="@dimen/thumb"
+            android:layout_height="@dimen/thumb" android:importantForAccessibility="no"
+            app:shapeAppearanceOverlay="@style/RoundedArt"/>
+        <LinearLayout android:layout_width="@dimen/zero" android:layout_weight="1"
+            android:layout_height="wrap_content" android:orientation="vertical"
+            android:layout_marginStart="@dimen/gap">
+            <TextView android:id="@+id/day" style="@style/DayLabel"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:id="@+id/title" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="@dimen/tiny"
+                android:textSize="@dimen/title" android:textStyle="bold" android:textColor="@color/ink"/>
+            <TextView android:id="@+id/summary" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="@dimen/tiny"
+                android:textColor="@color/text" android:textSize="@dimen/summary"
+                android:maxLines="2" android:ellipsize="end"/>
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -3,7 +3,6 @@
     <string name="day">Day %1$d</string>
     <string name="back">All days</string>
     <string name="example">Example drawing for %1$s</string>
-    <string name="steps">How to draw</string>
     <string name="title_01">Confident lines</string>
     <string name="summary_01">Join two dots in one stroke.</string>
     <string name="detail_01">Mark five pairs of dots at different distances. Rehearse the first stroke with the pencil just above the paper. Join the dots in one motion from your elbow. Repeat for the other pairs and compare the results.</string>
